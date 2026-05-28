@@ -445,7 +445,7 @@ const loader = new THREE.TextureLoader();
 let material1, material2, material3, material4, material5, mesh1, mesh2, mesh3, mesh4, mesh5;
 
 // 上層：person.png（溶解消失）
-loader.load('/textures/person.png', (texture) => {
+loader.load(`${import.meta.env.BASE_URL}textures/person.png`, (texture) => {
   material1 = new THREE.ShaderMaterial({
     uniforms: {
       uTexture: { value: texture },
@@ -467,7 +467,7 @@ loader.load('/textures/person.png', (texture) => {
 });
 
 // 下層：bg.png（溶解消失）
-loader.load('/textures/bg.png', (texture) => {
+loader.load(`${import.meta.env.BASE_URL}textures/bg.png`, (texture) => {
   material2 = new THREE.ShaderMaterial({
     uniforms: {
       uTexture: { value: texture },
@@ -489,7 +489,7 @@ loader.load('/textures/bg.png', (texture) => {
 });
 
 // 最底層：ChatGPT Image 3.png 上半 = bg（蝕刻 → 全彩顯現）
-loader.load('/textures/ChatGPT Image 3.png', (texture) => {
+loader.load(`${import.meta.env.BASE_URL}textures/ChatGPT Image 3.png`, (texture) => {
   const halfH = texture.image.height / 2;
 
   material4 = new THREE.ShaderMaterial({
@@ -528,7 +528,7 @@ loader.load('/textures/ChatGPT Image 3.png', (texture) => {
 });
 
 // 最上層：eyes.png（視差最大，追視效果）
-loader.load('/textures/eyes.png', (texture) => {
+loader.load(`${import.meta.env.BASE_URL}textures/eyes.png`, (texture) => {
   material3 = new THREE.ShaderMaterial({
     uniforms: {
       uTexture: { value: texture },

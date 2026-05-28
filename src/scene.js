@@ -8,11 +8,11 @@ import particleVert  from './shaders/particle.vert?raw'
 import particleFrag  from './shaders/particle.frag?raw'
 
 const PORTRAIT_URLS = [
-  '/textures/portrait1.jpg',
-  '/textures/portrait2.jpg',
-  '/textures/portrait3.jpg',
-  '/textures/portrait4.jpg',
-  '/textures/portrait5.jpg',
+  `${import.meta.env.BASE_URL}textures/portrait1.jpg`,
+  `${import.meta.env.BASE_URL}textures/portrait2.jpg`,
+  `${import.meta.env.BASE_URL}textures/portrait3.jpg`,
+  `${import.meta.env.BASE_URL}textures/portrait4.jpg`,
+  `${import.meta.env.BASE_URL}textures/portrait5.jpg`,
 ]
 
 // ── Procedural displacement/noise texture ────────────────────────────────────
